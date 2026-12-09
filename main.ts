@@ -20,7 +20,7 @@ for (const ch of chars) {
   if (code === undefined) {
     throw new Error("unreadable character in entry line");
   }
-  if ((code < 32 && code !== 10) || code === 127) {
+  if (code < 32 || code === 127) {
     throw new Error("control character in entry line");
   }
 }
